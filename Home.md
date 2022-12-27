@@ -33,4 +33,4 @@ Total score |   | 41 | -26 | -16 | 0
 # 3.4CONCEPT GENERATION
 ## 3.4.1 Concept 1
 ![IMG-20221227-WA0010](https://user-images.githubusercontent.com/119927379/209697402-ff4d28d5-9715-458a-b001-ae8b2f32e9ff.jpg)
-
+| a) blade b) roller C) display d) wood e) belt f) ac motor g) circuit h) LED | | This concept consents of body is wood and paper moment by roller and roller move the by the help ac motor.motor is run by battery.blade use cut card sheet and LED use for indication and display help for the enter Card sheet size
