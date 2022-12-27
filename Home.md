@@ -38,3 +38,5 @@ Total score |   | 41 | -26 | -16 | 0
 # 3.4.2 Concept 2
 ![IMG-20221227-WA0009](https://user-images.githubusercontent.com/119927379/209698340-df015eb2-d99a-46fc-9a26-83e861cc998c.jpg)
 
+a) blade b) wheel c) display d) metal e) gear f) DC motor g) circuit h) beep This concept is consent of body as metal and movement of the card sheet Use the wheel.wheel is move with help of gear and gear move the with a DC motor. beep is use to indication and display is help the enter size blade is used cut card sheet
+
