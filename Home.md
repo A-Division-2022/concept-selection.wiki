@@ -32,3 +32,5 @@ Total score |   | 41 | -26 | -16 | 0
 
 # 3.4CONCEPT GENERATION
 ## 3.4.1 Concept 1
+![IMG-20221227-WA0010](https://user-images.githubusercontent.com/119927379/209697402-ff4d28d5-9715-458a-b001-ae8b2f32e9ff.jpg)
+
